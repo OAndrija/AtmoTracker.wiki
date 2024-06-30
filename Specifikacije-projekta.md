@@ -1,4 +1,4 @@
-# Specifikacije projekta
+# 1. Specifikacije projekta
 
 ## 1.1 Namen projekta
 Namen tega študentskega projekta je razviti spletno aplikacijo za spremljanje vremena in onesnaženosti zraka po Sloveniji.
