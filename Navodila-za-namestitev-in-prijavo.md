@@ -1,4 +1,4 @@
-# Navodila za namestitev in prijavo
+# 2. Navodila za namestitev in prijavo
 
 ## 2.1 Namestitev
 
